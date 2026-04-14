@@ -1,0 +1,160 @@
+.viewjob-container {
+  padding: 2rem 2rem 2rem 18rem; /* ✅ push right for sidebar */
+  font-family: "Segoe UI", sans-serif;
+  background: #f8f9fc;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.viewjob-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.viewjob-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+.viewjob-header p {
+  color: #6c757d;
+  margin-top: 0.3rem;
+}
+
+.job-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.job-controls input,
+.job-controls select {
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  min-width: 220px;
+}
+
+.job-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.job-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+}
+
+.job-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.job-header h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0;
+  color: #2c3e50;
+}
+
+.job-type {
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: white;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.job-type.fulltime {
+  background: #007bff;
+}
+.job-type.remote {
+  background: #28a745;
+}
+.job-type.internship {
+  background: #ffc107;
+  color: black;
+}
+.job-type.contract {
+  background: #dc3545;
+}
+
+.company {
+  font-weight: bold;
+  margin: 0.4rem 0;
+  font-size: 1rem;
+}
+
+.location {
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.skills {
+  font-size: 0.9rem;
+  margin-bottom: 0.6rem;
+}
+
+.match-score {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+.match-high {
+  color: #28a745;
+}
+.match-medium {
+  color: #ffc107;
+}
+.match-low {
+  color: #dc3545;
+}
+
+.apply-btn {
+  align-self: flex-start;
+  padding: 0.7rem 1.2rem;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.apply-btn:hover {
+  background: #0056b3;
+}
+
+.error-msg {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}
+
+.no-jobs {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #777;
+}
